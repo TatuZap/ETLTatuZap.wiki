@@ -1,3 +1,7 @@
+Tabela de nivelamento de conhecimento
+
+***
+
 | Primeiro Nome | python (geral) | webservices APIs (REST - RESTful)  | FastApi (criação de webservices REST em python) | bibliotecas para análise de dados (pandas) | mongodb (Banco de Dados Não Relacional) | bibliotecas de aprendizado de máquina (tensorflow, keras, sklearn etc) | chatbots usando python  | teste unitários e de integração | Nível de conhecimento em git  | Nível de conhecimento em git flow |
 |:-------------:|:--------------:|:----------------------------------:|:-----------------------------------------------:|:------------------------------------------:|:---------------------------------------:|:----------------------------------------------------------------------:|:-----------------------:|:-------------------------------:|:-----------------------------:|:---------------------------------:|
 |  João Vitor   |        2       |                  1                 |                        1                        |                      2                     |                    1                    |                                    1                                   |            1            |                2                |               2               |                 1                 |
@@ -9,3 +13,10 @@
 |     Média     |       3,3      |                 2,7                |                       2,0                       |                     3,0                    |                   2,2                   |                                   1,8                                  |           2,0           |               2,3               |              3,2              |                1,7                |
 |    Mediana    |       3,5      |                 3,0                |                       1,5                       |                     3,5                    |                   2,0                   |                                   1,5                                  |           2,0           |               2,0               |              3,0              |                1,0                |
 | Desvio Padrão |       1,2      |                 1,5                |                       1,5                       |                     1,3                    |                   1,3                   |                                   1,0                                  |           1,1           |               1,0               |              0,8              |                1,2                |
+
+
+
+***
+
+# SPRINT 1
+Durante esse sprint teremos como objetivo a seguinte história, [Recuperar as matérias do usuário à partir do RA#7](https://github.com/TatuZap/ETLTatuZap/issues/7), considerando o nível de conhecimento decidimos separar metade do grupo para ficar responsável por esse issue (André, Danilo, João) 
